@@ -1,0 +1,27 @@
+{
+  "name": "turf",
+  "displayName": "Turf",
+  "version": "1.5.1",
+  "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Connects Cursor to the Turf MCP server. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand.",
+  "author": {
+    "name": "Turf LLC",
+    "email": "contact@turf.build"
+  },
+  "homepage": "https://turf.build/docs/",
+  "repository": "https://github.com/turfbuild/turf-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.svg",
+  "keywords": [
+    "turf",
+    "infrastructure-as-code",
+    "iac",
+    "opentofu",
+    "terraform",
+    "devops",
+    "platform-engineering",
+    "mcp"
+  ],
+  "category": "developer-tools",
+  "tags": ["infrastructure-as-code", "opentofu", "mcp"],
+  "mcpServers": "./mcp.json"
+}

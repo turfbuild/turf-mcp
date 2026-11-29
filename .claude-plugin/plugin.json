@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "turf",
+  "displayName": "Turf",
+  "version": "1.5.1",
+  "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Plan, apply and destroy your Terraform-compatible configurations from Claude Code, every plan stopping at an approval point before it applies. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand.",
+  "author": {
+    "name": "Turf LLC",
+    "email": "contact@turf.build",
+    "url": "https://turf.build"
+  },
+  "homepage": "https://turf.build/docs/",
+  "repository": "https://github.com/turfbuild/turf-mcp",
+  "license": "MIT",
+  "keywords": [
+    "infrastructure-as-code",
+    "opentofu",
+    "terraform",
+    "iac",
+    "devops",
+    "platform-engineering",
+    "kubernetes",
+    "mcp"
+  ],
+  "network": {
+    "hosts": ["registry.npmjs.org", "registry.opentofu.org", "api.opentofu.org"]
+  },
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://turf.build/docs/start/connect/",
+  "supportUrl": "https://turf.build/community/",
+  "privacyPolicyUrl": "https://turf.build/privacy/"
+}

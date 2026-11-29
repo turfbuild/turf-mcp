@@ -1,0 +1,5 @@
+# macOS Finder metadata; the plugin directory refuses a submission that carries it
+.DS_Store
+# Windows Explorer metadata, refused for the same reason
+Thumbs.db
+desktop.ini
