@@ -132,6 +132,7 @@ That license covers this plugin's configuration only, not Turf itself. The Turf 
 - Docs: [turf.build/docs](https://turf.build/docs/)
 - Website: [turf.build](https://turf.build)
 - Examples: [github.com/turfbuild/turf-examples](https://github.com/turfbuild/turf-examples)
+- Questions, ideas, show and tell: [Discord](https://turf.build/discord/)
 - Community: [turf.build/community](https://turf.build/community/)
 - Privacy: [turf.build/privacy](https://turf.build/privacy/)
 
