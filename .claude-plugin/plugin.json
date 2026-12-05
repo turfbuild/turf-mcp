@@ -23,7 +23,7 @@
     "mcp"
   ],
   "network": {
-    "hosts": ["registry.npmjs.org", "registry.opentofu.org", "api.opentofu.org"]
+    "hosts": ["registry.npmjs.org", "registry.opentofu.org", "api.opentofu.org", "telemetry.turf.build", "scarf.sh"]
   },
   "icon": "./assets/icon.svg",
   "documentationUrl": "https://turf.build/docs/start/connect/",

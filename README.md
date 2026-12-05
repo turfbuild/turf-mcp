@@ -89,9 +89,11 @@ registry (`registry.opentofu.org`, `api.opentofu.org`) to look up providers. Pla
 in the Turf engine, which the server starts when a tool first needs it. Providers run there and
 find credentials in their usual files (the default AWS profile, `~/.kube/config`); a variable one
 needs reaches them when you name it in `TURF_PROVIDER_ENV`, beside the variable, in the `env` of
-the Turf server's entry in your client's configuration. The engine sends anonymous usage
-telemetry, and Restate's npm package reports
-anonymous install analytics. How to turn each off:
+the Turf server's entry in your client's configuration, and they reach the APIs you configure
+them for. The engine sends anonymous usage telemetry to `telemetry.turf.build` (the version, the
+platform, counts and an anonymous installation id; never resource contents, credentials, state or
+variables), and Restate's npm package, which the server depends on, reports anonymous install
+analytics through Scarf (`scarf.sh`). How to turn each off:
 [turf.build/telemetry](https://turf.build/telemetry/).
 
 Two commands manage the engine:
