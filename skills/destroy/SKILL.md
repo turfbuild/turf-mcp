@@ -20,7 +20,7 @@ teardown cannot be undone.
 
 If the Turf tools are missing, tell the user the plugin needs Node 18 or later, and that the first
 start downloads Turf, which takes about a minute. The way through is the terminal: once they have
-read the terms (https://turf.build/license/v1/), they run `npx -y @turfbuild/turf-mcp-server@1.5.1 license accept`,
+read the terms (https://turf.build/license/v1/), they run `npx -y @turfbuild/turf-mcp-server@1.6.0 license accept`,
 which downloads Turf and records their acceptance, then restart Claude Code. Never accept the terms
 for them. The server starts the engine itself; if a call says the engine is still starting, call
 again.

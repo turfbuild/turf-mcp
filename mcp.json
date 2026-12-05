@@ -4,7 +4,7 @@
     "turf": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@turfbuild/turf-mcp-server@1.5.1"]
+      "args": ["-y", "@turfbuild/turf-mcp-server@1.6.0"]
     }
   }
 }

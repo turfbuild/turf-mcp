@@ -1,7 +1,7 @@
 {
   "name": "turf",
   "displayName": "Turf",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Connects Cursor to the Turf MCP server. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand.",
   "author": {
     "name": "Turf LLC",

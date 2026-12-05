@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "turf",
   "displayName": "Turf",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Plan, apply and destroy your Terraform-compatible configurations from Claude Code, every plan stopping at an approval point before it applies. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand.",
   "author": {
     "name": "Turf LLC",
