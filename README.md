@@ -32,11 +32,11 @@ need a [commercial license](https://turf.build/licensing/). No Turf tool does an
 accept the terms. Read them, then, once on this machine:
 
 ```sh
-npx -y @turfbuild/turf-mcp-server@1.5.1 license accept
+npx -y @turfbuild/turf-mcp-server@1.6.0 license accept
 ```
 
 That records your acceptance in `~/.turf/license.json`, which the server and the engine read; no
-restart is needed. It also downloads Turf, the same version the plugin runs (`1.5.1`), so the minute
+restart is needed. It also downloads Turf, the same version the plugin runs (`1.6.0`), so the minute
 passes here, in the terminal, and not inside Claude Code. Or set `TURF_ACCEPT_EULA=yes` yourself in the `env` of the Turf
 server's entry in your client's configuration: setting it accepts the terms. The plugin's own
 manifests carry no acceptance. Until you accept, the server lists its tools but every call
@@ -80,7 +80,7 @@ take free-form instructions after the directory.
 
 ## What the plugin runs
 
-The plugin runs one local command, `npx -y @turfbuild/turf-mcp-server@1.5.1`, which Claude Code starts
+The plugin runs one local command, `npx -y @turfbuild/turf-mcp-server@1.6.0`, which Claude Code starts
 as an MCP server. npx downloads the server from the npm registry at the first start (about 180 MB,
 about 550 MB unpacked). The plugin pins the server's version: each Turf release comes with a plugin
 release that moves the pin, and Claude Code picks it up when the plugin updates.
@@ -97,8 +97,8 @@ anonymous install analytics. How to turn each off:
 Two commands manage the engine:
 
 ```sh
-npx -y @turfbuild/turf-mcp-server@1.5.1 engine status
-npx -y @turfbuild/turf-mcp-server@1.5.1 engine stop
+npx -y @turfbuild/turf-mcp-server@1.6.0 engine status
+npx -y @turfbuild/turf-mcp-server@1.6.0 engine stop
 ```
 
 After an upgrade the engine that is running stays the old one until you stop it; the next call

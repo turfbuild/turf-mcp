@@ -1,17 +1,17 @@
 {
   "name": "turf",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Connects Gemini CLI to the Turf MCP server. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand.",
   "mcpServers": {
     "turf": {
       "command": "npx",
-      "args": ["-y", "@turfbuild/turf-mcp-server@1.5.1"]
+      "args": ["-y", "@turfbuild/turf-mcp-server@1.6.0"]
     }
   },
   "settings": [
     {
       "name": "Accept the Turf license terms",
-      "description": "Turf is proprietary software. Type yes to accept the Turf license terms (version 1.0, https://turf.build/license/v1/); typing yes accepts them. Free for individuals, education and small businesses within the Community limits; government and larger organizations need a commercial license. Leave it empty if you accept with `npx -y @turfbuild/turf-mcp-server@1.5.1 license accept` instead: without either, Turf's tools return the license notice.",
+      "description": "Turf is proprietary software. Type yes to accept the Turf license terms (version 1.0, https://turf.build/license/v1/); typing yes accepts them. Free for individuals, education and small businesses within the Community limits; government and larger organizations need a commercial license. Leave it empty if you accept with `npx -y @turfbuild/turf-mcp-server@1.6.0 license accept` instead: without either, Turf's tools return the license notice.",
       "envVar": "TURF_ACCEPT_EULA"
     }
   ],
