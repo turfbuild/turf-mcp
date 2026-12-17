@@ -2,7 +2,7 @@
   "mcpServers": {
     "turf": {
       "command": "npx",
-      "args": ["-y", "@turfbuild/turf-mcp-server@1.7.0"]
+      "args": ["-y", "@turfbuild/turf-mcp-server@1.7.1"]
     }
   }
 }
