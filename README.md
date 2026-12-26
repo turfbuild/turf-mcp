@@ -90,7 +90,9 @@ in the Turf engine, which the server starts when a tool first needs it. Provider
 find credentials in their usual files (the default AWS profile, `~/.kube/config`); a variable one
 needs reaches them when you name it in `TURF_PROVIDER_ENV`, beside the variable, in the `env` of
 the Turf server's entry in your client's configuration, and they reach the APIs you configure
-them for. The engine sends anonymous usage telemetry to `telemetry.turf.build` (the version, the
+them for. The engine keeps those named values for the drift checks it runs between your runs, and
+when you point the server at an engine on another machine (`TURF_RESTATE_URL`), they go to that
+engine. The engine sends anonymous usage telemetry to `telemetry.turf.build` (the version, the
 platform, counts and an anonymous installation id; never resource contents, credentials, state or
 variables), and Restate's npm package, which the server depends on, reports anonymous install
 analytics through Scarf (`scarf.sh`). How to turn each off:
