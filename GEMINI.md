@@ -9,7 +9,10 @@ server's `skill_deployment` tool and follow it. Call `skill_authoring` before yo
 or change a `.tf` or `*.turf.hcl` file, and `skill_guide` for use-case walkthroughs.
 These are MCP tools with no arguments, not Gemini skills.
 
-Never approve a plan the user would not, and destroy only on the user's explicit words.
+By default, apply a low-risk plan yourself only as the server's instructions define it, and show
+the user every other plan, always a destroy plan, calling `apply` only after they answer yes. The
+user's own instructions (their context files, or what they tell you) override these defaults;
+name the rule you applied. Destroy only on the user's explicit words.
 
 The server starts the Turf engine when a tool first needs it. If a call says the engine
 is still starting, call again. If a call returns the license notice, show it to the user:

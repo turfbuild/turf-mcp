@@ -3,7 +3,9 @@
 Turf™ is a self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu®. This
 repository is the Turf plugin for Claude Code and other agents: it connects your agent to the Turf
 Model Context Protocol® (MCP) server, so your agent plans, applies and destroys your
-Terraform®-compatible configurations, every plan stopping at an approval point before it applies.
+Terraform®-compatible configurations. By default your agent applies a low-risk plan itself and asks
+you before any other plan or a destroy, and your own instructions can change that:
+[Who approves a plan](#who-approves-a-plan).
 
 The plugin is configuration only. It runs Turf's MCP server through npx, which downloads it at the
 first start, and the server starts the Turf engine on your machine when a tool first needs it.
@@ -77,6 +79,29 @@ claude mcp remove turf
 The server's own prompts also appear in the `/` menu as `/plugin:turf:turf:guide`,
 `/plugin:turf:turf:up` and `/plugin:turf:turf:destroy`. The `/turf:` commands do the same work and
 take free-form instructions after the directory.
+
+## Who approves a plan
+
+Every plan stops before anything applies, and calling `apply` with the plan's digest applies that
+plan and no other.
+
+These are Turf's defaults:
+
+- **Claude applies a low-risk plan itself** and tells you what it applied. Low-risk means creates
+  and in-place updates only: nothing replaced, nothing that holds data or state deleted, no IAM or
+  network-exposure change, and no warning Claude cannot explain.
+- **Every other plan, and always a destroy plan, needs your yes.** Claude shows you the plan, asks,
+  and calls `apply` only after you answer yes.
+
+**Your instructions decide over the defaults,** stricter or looser: a rule in your project's
+`AGENTS.md` or `CLAUDE.md` (Claude Code reads `AGENTS.md` when there is no `CLAUDE.md`), or what
+you tell Claude. For example, "ask me about every plan in `prod/`", or "replaces in `staging` need
+no yes". When Claude applies a plan without asking, it names the rule that allowed it.
+
+For a prompt from Claude Code itself before every `apply` call, put `mcp__plugin_turf_turf__apply`
+in your `permissions.ask` rules; an organization can set the same rule in its managed settings.
+
+[Approval](https://turf.build/docs/concepts/approval/) in the docs has the rest.
 
 ## What the plugin runs
 
