@@ -3,7 +3,7 @@
   "name": "turf",
   "displayName": "Turf",
   "version": "1.7.2",
-  "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Plan, apply and destroy your Terraform-compatible configurations from Claude Code. By default Claude applies a low-risk plan itself and asks you before any other plan or a destroy; your AGENTS.md or CLAUDE.md can change that. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand.",
+  "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Plan, apply and destroy your Terraform-compatible configurations from Claude Code. By default Claude applies a low-risk plan itself and asks you before any other plan or a destroy; your AGENTS.md or CLAUDE.md can change that. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand. Turf is proprietary, with a free Community Edition; terms apply.",
   "author": {
     "name": "Turf LLC",
     "email": "contact@turf.build",
@@ -11,7 +11,7 @@
   },
   "homepage": "https://turf.build/docs/",
   "repository": "https://github.com/turfbuild/turf-mcp",
-  "license": "MIT",
+  "license": "MIT AND LicenseRef-Turf-Community-1.0",
   "keywords": [
     "infrastructure-as-code",
     "opentofu",

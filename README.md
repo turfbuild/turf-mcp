@@ -156,6 +156,8 @@ That license covers this plugin's configuration only, not Turf itself. The Turf 
 [turf.build/license/v1](https://turf.build/license/v1/). Accept those terms before Turf runs
 ([Accept the license](#accept-the-license)). Questions: licensing@turf.build.
 
+So the manifests' `license` field names both: `MIT AND LicenseRef-Turf-Community-1.0`.
+
 ## Links
 
 - Docs: [turf.build/docs](https://turf.build/docs/)

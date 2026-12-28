@@ -2,14 +2,14 @@
   "name": "turf",
   "displayName": "Turf",
   "version": "1.7.2",
-  "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Connects Cursor to the Turf MCP server. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand.",
+  "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Connects Cursor to the Turf MCP server. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand. Turf is proprietary, with a free Community Edition; terms apply.",
   "author": {
     "name": "Turf LLC",
     "email": "contact@turf.build"
   },
   "homepage": "https://turf.build/docs/",
   "repository": "https://github.com/turfbuild/turf-mcp",
-  "license": "MIT",
+  "license": "MIT AND LicenseRef-Turf-Community-1.0",
   "logo": "assets/icon.svg",
   "keywords": [
     "turf",
